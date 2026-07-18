@@ -1,8 +1,9 @@
 {
   "expo": {
-    "name": "centsible",
+    "name": "CentSible",
     "slug": "centsible",
     "version": "1.0.0",
+    "scheme": "centsible",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
@@ -19,7 +20,18 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
-    }
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "CentSible needs access to your photos to attach bill images.",
+          "cameraPermission": "CentSible needs camera access to capture bill images."
+        }
+      ]
+    ]
   }
 }
